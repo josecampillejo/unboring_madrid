@@ -1,0 +1,50 @@
+:root {
+  --text: #4a4550;
+  --text-h: #1a1620;
+  --bg: #faf8f6;
+  --card-bg: #ffffff;
+  --border: #e6e1de;
+  --accent: #c0392b;
+  --accent-bg: rgba(192, 57, 43, 0.08);
+
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  font: 16px/145% var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--sans);
+  font-weight: 600;
+  color: var(--text-h);
+  margin: 0;
+}
+
+a {
+  color: var(--accent);
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+input {
+  font: inherit;
+}
